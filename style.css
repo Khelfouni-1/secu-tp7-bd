@@ -1,0 +1,67 @@
+
+/* Mise en forme générale */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f5f8;
+    margin: 30px;
+}
+
+/* Titre */
+
+h1 {
+    color: #1769aa;
+    text-align: center;
+}
+
+/* Liens */
+
+a {
+    color: #1769aa;
+    text-decoration: none;
+}
+
+/* Formulaires */
+
+form {
+    width: 400px;
+    margin: auto;
+}
+
+/* Champs */
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    box-sizing: border-box;
+}
+
+/* Boutons */
+
+button {
+    padding: 10px 20px;
+    background-color: #1769aa;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Tableau */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #1769aa;
+    color: white;
+}
